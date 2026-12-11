@@ -212,6 +212,10 @@ In **root `index.html`** also:
    ```html
    <li><a href="{lang}/index.html">{Native name}</a></li>
    ```
+3. Bump the hard-coded **language count** (one per `{lang}/` directory, plus English). It appears in five places: the `description`, `og:description` and `twitter:description` meta tags, the JSON-LD `description`, and the `<noscript>` text (where the number wraps onto the line before "languages."). Locate them all with:
+   ```bash
+   grep -n -E '[0-9]+ languages|in [0-9]+$' index.html
+   ```
 
 ---
 
@@ -351,6 +355,7 @@ grep -n "ción\|ñol\|Inglés\|Francés\|Alemán\|Turco\|Griego\|Hebreo\|Chino\|
 - [ ] Create `{lang}/timeline.html` (translated title, meta tags, canonical, OG/Twitter tags, inline D3.js UI strings, hero text)
 - [ ] Add `hreflang` link to root `index.html` (root `links.html`, `book_shelf.html`, `md-viewer.html`, and `timeline.html` do **not** need `hreflang`)
 - [ ] Add language to `inLanguage` array and language picker list in root `index.html`
+- [ ] Bump the language count in root `index.html` (meta/OG/Twitter descriptions, JSON-LD `description`, `<noscript>` text)
 - [ ] Add `hreflang` link and language picker list entry to every existing `{lang}/index.html` (use bulk-update script above)
 - [ ] Add `<url>` block to `sitemap.xml`
 - [ ] Add entry to **Language Editions** list in `README.md`
