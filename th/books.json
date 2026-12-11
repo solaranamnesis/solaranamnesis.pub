@@ -9020,5 +9020,76 @@
     "author_url": {
       "Simon Chetty": "https://en.wikipedia.org/wiki/Simon_Casie_Chetty"
     }
+  },
+  {
+    "id": "000141",
+    "title": "Sri Navaneetham or the Rukmini Lectures for 1929",
+    "author": "Ramanujapuram Narasimhacharya",
+    "year": "พ.ศ. 2473",
+    "languages": "ทมิฬ",
+    "image": "assets/images/bookthumb4.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "ประวัติศาสตร์, ศาสนา, อินเดีย, เทพธิดา, เทพปกรณัม, วรรณกรรม, พุทธศาสนา, เอเชีย, ทันตระ, จักรวาลวิทยา, ชีววิทยา",
+    "thumbs": [
+      {
+        "class": "book-00858",
+        "label": "Charis SIL",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil.pdf"
+      },
+      {
+        "class": "book-00859",
+        "label": "Gentium Plus",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-gentiumplus.pdf"
+      },
+      {
+        "class": "book-00860",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 1",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom01.pdf"
+      },
+      {
+        "class": "book-00861",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 2",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom02.pdf"
+      },
+      {
+        "class": "book-00862",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 3",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom03.pdf"
+      },
+      {
+        "class": "book-00863",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 4",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom04.pdf"
+      },
+      {
+        "class": "book-00864",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 5",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom05.pdf"
+      },
+      {
+        "class": "book-00865",
+        "label": "การออกแบบกระดาษที่กำหนดเอง 6",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom06.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "มาร์กดาวน์",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/ramanujapuram-narasimhacharya/rukmini-lectures/full-text-tamil-gfm.md"
+      },
+      {
+        "text": "ดูที่ archive.org",
+        "link": "https://archive.org/details/narasimhacharya-sri-navaneetham-rukmini-lectures-1930-tamil/"
+      },
+      {
+        "text": "ไฟล์ LaTeX",
+        "link": "https://github.com/solaranamnesis/ramanujapuram-narasimhacharya/tree/main/rukmini-lectures"
+      },
+      {
+        "text": "เอชทีเอ็มแอล",
+        "link": "https://www.solaranamnesis.pub/th/md-viewer.html#000141"
+      }
+    ],
+    "collections": "น้อยกว่า 50,000 คำ; มูเซอิออน"
   }
 ]

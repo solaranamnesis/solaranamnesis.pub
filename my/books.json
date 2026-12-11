@@ -9020,5 +9020,76 @@
     "author_url": {
       "Simon Chetty": "https://en.wikipedia.org/wiki/Simon_Casie_Chetty"
     }
+  },
+  {
+    "id": "000141",
+    "title": "Sri Navaneetham or the Rukmini Lectures for 1929",
+    "author": "Ramanujapuram Narasimhacharya",
+    "year": "1930",
+    "languages": "တမီလ်",
+    "image": "assets/images/bookthumb4.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "သမိုင်း, ဘာသာရေး, အိန္ဒိယ, နတ်မိန်းမ, ဧကရာဇ်ဇာတ်လမ်းများ, စာပေ, ဗုဒ္ဓဘာသာ, အာရှ, တန္တြာ, စကြဝဠာဗေဒ, ဇီဝဗေဒ",
+    "thumbs": [
+      {
+        "class": "book-00858",
+        "label": "Charis SIL",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil.pdf"
+      },
+      {
+        "class": "book-00859",
+        "label": "Gentium Plus",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-gentiumplus.pdf"
+      },
+      {
+        "class": "book-00860",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၁",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom01.pdf"
+      },
+      {
+        "class": "book-00861",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၂",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom02.pdf"
+      },
+      {
+        "class": "book-00862",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၃",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom03.pdf"
+      },
+      {
+        "class": "book-00863",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၄",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom04.pdf"
+      },
+      {
+        "class": "book-00864",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၅",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom05.pdf"
+      },
+      {
+        "class": "book-00865",
+        "label": "ကိုယ်ပိုင်ဒီဇိုင်း ၆",
+        "pdfUrl": "https://cdn.solaranamnesis.com/Narasimhacharya/Rukmini/narasimhacharya-rukmini-lectures-1930-tamil-custom06.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "Markdown",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/ramanujapuram-narasimhacharya/rukmini-lectures/full-text-tamil-gfm.md"
+      },
+      {
+        "text": "archive.org တွင်ကြည့်ပါ",
+        "link": "https://archive.org/details/narasimhacharya-sri-navaneetham-rukmini-lectures-1930-tamil/"
+      },
+      {
+        "text": "LaTeX ဖိုင်များ",
+        "link": "https://github.com/solaranamnesis/ramanujapuram-narasimhacharya/tree/main/rukmini-lectures"
+      },
+      {
+        "text": "HTML",
+        "link": "https://www.solaranamnesis.pub/my/md-viewer.html#000141"
+      }
+    ],
+    "collections": "စကားလုံး ၅၀,၀၀၀ အောက်; မူဆီယွန်"
   }
 ]
