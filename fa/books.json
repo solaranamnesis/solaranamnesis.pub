@@ -9152,5 +9152,71 @@
       }
     ],
     "collections": "کمتر از ۵۰ هزار کلمه"
+  },
+  {
+    "id": "000143",
+    "title": "Behula: The Indian \"Pilgrim's Progress\"",
+    "author": "James Petavel",
+    "year": "1302 ه.ش.",
+    "languages": "انگلیسی",
+    "image": "assets/images/bookthumb6.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "تاریخ, دین, مارشناسی, هند, الهه, اسطوره‌شناسی, ادبیات, آسیا, زیست‌شناسی",
+    "thumbs": [
+      {
+        "class": "book-00872",
+        "label": "Ebgaramond",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english.pdf"
+      },
+      {
+        "class": "book-00873",
+        "label": "Atkinson",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-atkinson.pdf"
+      },
+      {
+        "class": "book-00874",
+        "label": "Biolinum",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-biolinum.pdf"
+      },
+      {
+        "class": "book-00875",
+        "label": "Coelacanth",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-coelacanth.pdf"
+      },
+      {
+        "class": "book-00876",
+        "label": "Aurical",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-aurical.pdf"
+      },
+      {
+        "class": "book-00877",
+        "label": "طراحی کاغذ سفارشی 1",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-custom01.pdf"
+      },
+      {
+        "class": "book-00878",
+        "label": "طراحی کاغذ سفارشی 2",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-custom02.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "مارک‌داون",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/James-William-Petavel/behula/full-text-english-gfm.md"
+      },
+      {
+        "text": "مشاهده در archive.org",
+        "link": "https://archive.org/details/james-w-petavel-behula-1923-english/"
+      },
+      {
+        "text": "فایل‌های LaTeX",
+        "link": "https://github.com/solaranamnesis/james-william-petavel/tree/main/behula"
+      },
+      {
+        "text": "اچ‌تی‌ام‌ال",
+        "link": "https://www.solaranamnesis.pub/fa/md-viewer.html#000143"
+      }
+    ],
+    "collections": "کمتر از ۵۰ هزار کلمه"
   }
 ]

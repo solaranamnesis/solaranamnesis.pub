@@ -9152,5 +9152,71 @@
       }
     ],
     "collections": "५०,००० शब्द भन्दा कम"
+  },
+  {
+    "id": "000143",
+    "title": "Behula: The Indian \"Pilgrim's Progress\"",
+    "author": "James Petavel",
+    "year": "1043 𑐣𑐾𑐥𑐵𑐮 𑐳𑐩𑑂𑐧𑐟𑑂",
+    "languages": "अङ्ग्रेजी",
+    "image": "assets/images/bookthumb6.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "बाखँ, धर्म, ओफियोलोजि, भारत, देवी ३., पौराणिक कथा ३., साहित्य, एसिया, जीव विज्ञान ३.",
+    "thumbs": [
+      {
+        "class": "book-00872",
+        "label": "Ebgaramond",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english.pdf"
+      },
+      {
+        "class": "book-00873",
+        "label": "Atkinson",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-atkinson.pdf"
+      },
+      {
+        "class": "book-00874",
+        "label": "Biolinum",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-biolinum.pdf"
+      },
+      {
+        "class": "book-00875",
+        "label": "Coelacanth",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-coelacanth.pdf"
+      },
+      {
+        "class": "book-00876",
+        "label": "Aurical",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-aurical.pdf"
+      },
+      {
+        "class": "book-00877",
+        "label": "नयाँ कागजको डिजाइन १",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-custom01.pdf"
+      },
+      {
+        "class": "book-00878",
+        "label": "नयाँ कागजको डिजाइन २",
+        "pdfUrl": "https://cdn.solaranamnesis.com/JamesWPetavel/Behula/james-w-petavel-behula-1923-full-text-english-custom02.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "Markdown",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/James-William-Petavel/behula/full-text-english-gfm.md"
+      },
+      {
+        "text": "archive.org मा हेर्नुहोस्",
+        "link": "https://archive.org/details/james-w-petavel-behula-1923-english/"
+      },
+      {
+        "text": "LaTeX फाइलहरू",
+        "link": "https://github.com/solaranamnesis/james-william-petavel/tree/main/behula"
+      },
+      {
+        "text": "एच टी एम् एल्",
+        "link": "https://www.solaranamnesis.pub/new/md-viewer.html#000143"
+      }
+    ],
+    "collections": "५०,००० शब्द भन्दा कम"
   }
 ]
