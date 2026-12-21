@@ -122,7 +122,8 @@
       "Missionary": "مبشر",
       "Maps": "خرائط",
       "Cartography": "رسم الخرائط",
-      "Architecture": "العمارة"
+      "Architecture": "العمارة",
+      "Ophiology": "علم الثعابين"
     },
     "languages": {
       "French": "الفرنسية",
@@ -283,7 +284,8 @@
       "Missionary": "ধর্মপ্রচারক",
       "Maps": "মানচিত্র",
       "Cartography": "মানচিত্রবিদ্যা",
-      "Architecture": "স্থাপত্য"
+      "Architecture": "স্থাপত্য",
+      "Ophiology": "সর্পবিদ্যা"
     },
     "languages": {
       "French": "ফরাসি",
@@ -445,7 +447,8 @@
       "Missionary": "ཆོས་འགྲེལ་བ",
       "Maps": "ས་ཁྲ།",
       "Cartography": "ས་ཁྲ་བཟོ་རིག་པ།",
-      "Architecture": "བཟོ་རིག་པ།"
+      "Architecture": "བཟོ་རིག་པ།",
+      "Ophiology": "སྦྲུལ་རིག་པ།"
     },
     "languages": {
       "French": "ཧྥ་རན་སི།",
@@ -603,7 +606,8 @@
       "Missionary": "Missionar",
       "Maps": "Karten",
       "Cartography": "Kartografie",
-      "Architecture": "Architektur"
+      "Architecture": "Architektur",
+      "Ophiology": "Ophiologie"
     },
     "languages": {
       "French": "Französisch",
@@ -764,7 +768,8 @@
       "Missionary": "Ιεραπόστολος",
       "Maps": "Χάρτες",
       "Cartography": "Χαρτογραφία",
-      "Architecture": "Αρχιτεκτονική"
+      "Architecture": "Αρχιτεκτονική",
+      "Ophiology": "Οφιολογία"
     },
     "languages": {
       "French": "Γαλλικά",
@@ -922,7 +927,8 @@
       "Missionary": "Misiisto",
       "Maps": "Mapoj",
       "Cartography": "Kartografio",
-      "Architecture": "Arkitekturo"
+      "Architecture": "Arkitekturo",
+      "Ophiology": "Ofiologio"
     },
     "languages": {
       "French": "Franca",
@@ -1080,7 +1086,8 @@
       "Missionary": "Misionero",
       "Maps": "Mapas",
       "Cartography": "Cartografía",
-      "Architecture": "Arquitectura"
+      "Architecture": "Arquitectura",
+      "Ophiology": "Ofiología"
     },
     "languages": {
       "French": "Francés",
@@ -1241,7 +1248,8 @@
       "Missionary": "مبلغ",
       "Maps": "نقشه‌ها",
       "Cartography": "نقشه‌کشی",
-      "Architecture": "معماری"
+      "Architecture": "معماری",
+      "Ophiology": "مارشناسی"
     },
     "languages": {
       "French": "فرانسوی",
@@ -1406,7 +1414,8 @@
       "Missionary": "Missionnaire",
       "Maps": "Cartes",
       "Cartography": "Cartographie",
-      "Architecture": "Architecture"
+      "Architecture": "Architecture",
+      "Ophiology": "Ophiologie"
     },
     "languages": {
       "French": "Français",
@@ -1564,7 +1573,8 @@
       "Missionary": "Misyonè",
       "Maps": "Kat",
       "Cartography": "Katografi",
-      "Architecture": "Achitekti"
+      "Architecture": "Achitekti",
+      "Ophiology": "Ofyoloji"
     },
     "languages": {
       "French": "Franse",
@@ -1722,7 +1732,8 @@
       "Missionary": "Missionario",
       "Maps": "Cartas",
       "Cartography": "Cartographia",
-      "Architecture": "Architectura"
+      "Architecture": "Architectura",
+      "Ophiology": "Ophiologia"
     },
     "languages": {
       "French": "Francese",
@@ -1883,7 +1894,8 @@
       "Missionary": "מיסיונר",
       "Maps": "מפות",
       "Cartography": "קרטוגרפיה",
-      "Architecture": "אדריכלות"
+      "Architecture": "אדריכלות",
+      "Ophiology": "אופיולוגיה"
     },
     "languages": {
       "French": "צרפתית",
@@ -2049,7 +2061,8 @@
       "Missionary": "धर्म प्रचारक",
       "Maps": "मानचित्र",
       "Cartography": "मानचित्रकला",
-      "Architecture": "वास्तुकला"
+      "Architecture": "वास्तुकला",
+      "Ophiology": "सर्पविज्ञान"
     },
     "languages": {
       "French": "फ्रांसीसी",
@@ -2210,7 +2223,8 @@
       "Missionary": "Misszionárius",
       "Maps": "Térképek",
       "Cartography": "Térképészet",
-      "Architecture": "Építészet"
+      "Architecture": "Építészet",
+      "Ophiology": "Ofiológia"
     },
     "languages": {
       "French": "Francia",
@@ -2372,7 +2386,8 @@
       "Missionary": "Միսիոնար",
       "Maps": "Քարտեզներ",
       "Cartography": "Քարտեզագրություն",
-      "Architecture": "Ճարտարապետություն"
+      "Architecture": "Ճարտարապետություն",
+      "Ophiology": "Օֆիոլոգիա"
     },
     "languages": {
       "French": "Ֆրանսերեն",
@@ -2538,7 +2553,8 @@
       "Missionary": "Misionaris",
       "Maps": "Peta",
       "Cartography": "Kartografi",
-      "Architecture": "Arsitektur"
+      "Architecture": "Arsitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Prancis",
@@ -2698,7 +2714,8 @@
       "Missionary": "Missionario",
       "Maps": "Mappe",
       "Cartography": "Cartografia",
-      "Architecture": "Architettura"
+      "Architecture": "Architettura",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Francese",
@@ -2859,7 +2876,8 @@
       "Missionary": "宣教師",
       "Maps": "地図 (ちず)",
       "Cartography": "地図学 (ちずがく)",
-      "Architecture": "建築 (けんちく)"
+      "Architecture": "建築 (けんちく)",
+      "Ophiology": "蛇類学 (じゃるいがく)"
     },
     "languages": {
       "French": "フランス語 (フランスご)",
@@ -3017,7 +3035,8 @@
       "Missionary": "선교사",
       "Maps": "지도",
       "Cartography": "지도학",
-      "Architecture": "건축"
+      "Architecture": "건축",
+      "Ophiology": "뱀학"
     },
     "languages": {
       "French": "프랑스어",
@@ -3175,7 +3194,8 @@
       "Missionary": "मिशनरी",
       "Maps": "नक्सा",
       "Cartography": "नक्सा विज्ञान",
-      "Architecture": "वास्तुकला"
+      "Architecture": "वास्तुकला",
+      "Ophiology": "ओफियोलोजि"
     },
     "languages": {
       "French": "फ्रेन्च",
@@ -3340,7 +3360,8 @@
       "Missionary": "Missionaris",
       "Maps": "Kaarten",
       "Cartography": "Cartografie",
-      "Architecture": "Architectuur"
+      "Architecture": "Architectuur",
+      "Ophiology": "Ofiologie"
     },
     "languages": {
       "French": "Frans",
@@ -3498,7 +3519,8 @@
       "Missionary": "ମିଶନାରୀ",
       "Maps": "ମାନଚିତ୍ର",
       "Cartography": "ମାନଚିତ୍ର ବିଜ୍ଞାନ",
-      "Architecture": "ସ୍ଥାପତ୍ୟ"
+      "Architecture": "ସ୍ଥାପତ୍ୟ",
+      "Ophiology": "ସର୍ପବିଜ୍ଞାନ"
     },
     "languages": {
       "French": "ଫରାସୀ‌",
@@ -3663,7 +3685,8 @@
       "Missionary": "ਮਿਸ਼ਨਰੀ",
       "Maps": "ਨਕਸ਼ੇ",
       "Cartography": "ਨਕਸ਼ਾਨਵੀਸੀ",
-      "Architecture": "ਆਰਕੀਟੈਕਚਰ"
+      "Architecture": "ਆਰਕੀਟੈਕਚਰ",
+      "Ophiology": "ਸੱਪ ਵਿਗਿਆਨ"
     },
     "languages": {
       "French": "ਫਰਾਂਸੀਸੀ",
@@ -3824,7 +3847,8 @@
       "Missionary": "Misjonarz",
       "Maps": "Mapy",
       "Cartography": "Kartografia",
-      "Architecture": "Architektura"
+      "Architecture": "Architektura",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Francuski",
@@ -3982,7 +4006,8 @@
       "Missionary": "Missionário",
       "Maps": "Mapas",
       "Cartography": "Cartografia",
-      "Architecture": "Arquitetura"
+      "Architecture": "Arquitetura",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Francês",
@@ -4143,7 +4168,8 @@
       "Missionary": "Миссионер",
       "Maps": "Карты",
       "Cartography": "Картография",
-      "Architecture": "Архитектура"
+      "Architecture": "Архитектура",
+      "Ophiology": "Офиология"
     },
     "languages": {
       "French": "Французский",
@@ -4301,7 +4327,8 @@
       "Missionary": "ධර්ම දූතයා",
       "Maps": "සිතියම්",
       "Cartography": "සිතියම් විද්‍යාව",
-      "Architecture": "වාස්තු විද්‍යාව"
+      "Architecture": "වාස්තු විද්‍යාව",
+      "Ophiology": "සර්ප විද්‍යාව"
     },
     "languages": {
       "French": "ප්‍රංශ",
@@ -4466,7 +4493,8 @@
       "Missionary": "Missionär",
       "Maps": "Kartor",
       "Cartography": "Kartografi",
-      "Architecture": "Arkitektur"
+      "Architecture": "Arkitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Franska",
@@ -4627,7 +4655,8 @@
       "Missionary": "Msionari",
       "Maps": "Ramani",
       "Cartography": "Uchoraji ramani",
-      "Architecture": "Usanifu"
+      "Architecture": "Usanifu",
+      "Ophiology": "Ofiolojia"
     },
     "languages": {
       "French": "Kifaransa",
@@ -4785,7 +4814,8 @@
       "Missionary": "மிஷனரி",
       "Maps": "வரைபடங்கள்",
       "Cartography": "வரைபட அறிவியல்",
-      "Architecture": "கட்டிடக்கலை"
+      "Architecture": "கட்டிடக்கலை",
+      "Ophiology": "பாம்பியல்"
     },
     "languages": {
       "French": "பிரெஞ்சு",
@@ -4953,7 +4983,8 @@
       "Missionary": "มิชชันนารี",
       "Maps": "แผนที่",
       "Cartography": "การทำแผนที่",
-      "Architecture": "สถาปัตยกรรม"
+      "Architecture": "สถาปัตยกรรม",
+      "Ophiology": "งูวิทยา"
     },
     "languages": {
       "French": "ฝรั่งเศส",
@@ -5117,7 +5148,8 @@
       "Missionary": "Misyonero",
       "Maps": "Mga Mapa",
       "Cartography": "Kartograpiya",
-      "Architecture": "Arkitektura"
+      "Architecture": "Arkitektura",
+      "Ophiology": "Ofiolohiya"
     },
     "languages": {
       "Armenian": "Armenyo",
@@ -5278,7 +5310,8 @@
       "Missionary": "Misyoner",
       "Maps": "Haritalar",
       "Cartography": "Kartografya",
-      "Architecture": "Mimarlık"
+      "Architecture": "Mimarlık",
+      "Ophiology": "Yılan bilimi"
     },
     "languages": {
       "French": "Fransızca",
@@ -5439,7 +5472,8 @@
       "Missionary": "Nhà truyền giáo",
       "Maps": "Bản đồ",
       "Cartography": "Bản đồ học",
-      "Architecture": "Kiến trúc"
+      "Architecture": "Kiến trúc",
+      "Ophiology": "Rắn học"
     },
     "languages": {
       "French": "Tiếng Pháp",
@@ -5601,7 +5635,8 @@
       "Missionary": "传教士",
       "Maps": "地图",
       "Cartography": "地图学",
-      "Architecture": "建筑"
+      "Architecture": "建筑",
+      "Ophiology": "蛇类学"
     },
     "languages": {
       "French": "法语",
@@ -5762,7 +5797,8 @@
       "Missionary": "მისიონერი",
       "Maps": "რუკები",
       "Cartography": "კარტოგრაფია",
-      "Architecture": "არქიტექტურა"
+      "Architecture": "არქიტექტურა",
+      "Ophiology": "ოფიოლოგია"
     },
     "languages": {
       "French": "ფრანგული",
@@ -5923,7 +5959,8 @@
       "Missionary": "ಮಿಷನರಿ",
       "Maps": "ನಕ್ಷೆಗಳು",
       "Cartography": "ನಕ್ಷೆಶಾಸ್ತ್ರ",
-      "Architecture": "ವಾಸ್ತುಶಿಲ್ಪ"
+      "Architecture": "ವಾಸ್ತುಶಿಲ್ಪ",
+      "Ophiology": "ಸರ್ಪಶಾಸ್ತ್ರ"
     },
     "languages": {
       "French": "ಫ್ರೆಂಚ್",
@@ -6084,7 +6121,8 @@
       "Missionary": "ሚሲዮናዊ",
       "Maps": "ካርታዎች",
       "Cartography": "ካርታግራፊ",
-      "Architecture": "ስነ-ሕንፃ"
+      "Architecture": "ስነ-ሕንፃ",
+      "Ophiology": "ኦፊዮሎጂ"
     },
     "languages": {
       "French": "ፈረንሳይኛ",
@@ -6249,7 +6287,8 @@
       "Missionary": "Ajíhìnrere",
       "Maps": "Àwòrán ilẹ̀",
       "Cartography": "Ìyàwòrán ilẹ̀",
-      "Architecture": "Iṣẹ́ ọnà ilé"
+      "Architecture": "Iṣẹ́ ọnà ilé",
+      "Ophiology": "Ìmọ̀ Ejò"
     },
     "languages": {
       "French": "Faransé",
@@ -6407,7 +6446,8 @@
       "Missionary": "Misinéir",
       "Maps": "Léarscáileanna",
       "Cartography": "Cartagrafaíocht",
-      "Architecture": "Ailtireacht"
+      "Architecture": "Ailtireacht",
+      "Ophiology": "Nathaireolaíocht"
     },
     "languages": {
       "French": "Fraincis",
@@ -6568,7 +6608,8 @@
       "Missionary": "ધર્મ-પ્રચારક",
       "Maps": "નકશા",
       "Cartography": "નકશાશાસ્ત્ર",
-      "Architecture": "સ્થાપત્ય"
+      "Architecture": "સ્થાપત્ય",
+      "Ophiology": "સર્પશાસ્ત્ર"
     },
     "languages": {
       "French": "ફ્રેન્ચ",
@@ -6729,7 +6770,8 @@
       "Missionary": "Mai yaɗa addini",
       "Maps": "Taswirori",
       "Cartography": "Zanen taswira",
-      "Architecture": "Gine-gine"
+      "Architecture": "Gine-gine",
+      "Ophiology": "Ilimin Macizai"
     },
     "languages": {
       "French": "Faransanci",
@@ -6890,7 +6932,8 @@
       "Missionary": "Misionaris",
       "Maps": "Peta",
       "Cartography": "Kartografi",
-      "Architecture": "Arsitektur"
+      "Architecture": "Arsitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Prancis",
@@ -7051,7 +7094,8 @@
       "Missionary": "مبلغ",
       "Maps": "نقشے",
       "Cartography": "نقشہ نگاری",
-      "Architecture": "فن تعمیر"
+      "Architecture": "فن تعمیر",
+      "Ophiology": "اوفیولوجی"
     },
     "languages": {
       "French": "فرانسیسی",
@@ -7212,7 +7256,8 @@
       "Missionary": "మిషనరీ",
       "Maps": "పటాలు",
       "Cartography": "పటశాస్త్రం",
-      "Architecture": "వాస్తుశిల్పం"
+      "Architecture": "వాస్తుశిల్పం",
+      "Ophiology": "సర్ప శాస్త్రం"
     },
     "languages": {
       "French": "ఫ్రెంచ్",
@@ -7373,7 +7418,8 @@
       "Missionary": "मिशनरी",
       "Maps": "नकाशे",
       "Cartography": "नकाशाशास्त्र",
-      "Architecture": "वास्तुकला"
+      "Architecture": "वास्तुकला",
+      "Ophiology": "सर्पशास्त्र"
     },
     "languages": {
       "French": "फ्रेंच",
@@ -7534,7 +7580,8 @@
       "Missionary": "Missionarius",
       "Maps": "Mappae",
       "Cartography": "Ars cartographica",
-      "Architecture": "Architectura"
+      "Architecture": "Architectura",
+      "Ophiology": "Ophiologia"
     },
     "languages": {
       "French": "Gallica",
@@ -7695,7 +7742,8 @@
       "Missionary": "Misiolariak",
       "Maps": "Mapak",
       "Cartography": "Kartografia",
-      "Architecture": "Arkitektura"
+      "Architecture": "Arkitektura",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Frantsesa",
@@ -7856,7 +7904,8 @@
       "Missionary": "Lähetyssaarnaaja",
       "Maps": "Kartat",
       "Cartography": "Kartografia",
-      "Architecture": "Arkkitehtuuri"
+      "Architecture": "Arkkitehtuuri",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Ranska",
@@ -8017,7 +8066,8 @@
       "Missionary": "Миссионер",
       "Maps": "Gazryn zurag",
       "Cartography": "Kartograf",
-      "Architecture": "Arkhitektur"
+      "Architecture": "Arkhitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Frans",
@@ -8175,7 +8225,8 @@
       "Missionary": "Миссионер",
       "Maps": "Карталар",
       "Cartography": "Картография",
-      "Architecture": "Архитектура"
+      "Architecture": "Архитектура",
+      "Ophiology": "Офиология"
     },
     "languages": {
       "French": "Француз",
@@ -8333,7 +8384,8 @@
       "Missionary": "Missionar",
       "Maps": "Kaarten",
       "Cartography": "Kartographie",
-      "Architecture": "Architektur"
+      "Architecture": "Architektur",
+      "Ophiology": "Ophiologie"
     },
     "languages": {
       "French": "Franséisch",
@@ -8491,7 +8543,8 @@
       "Missionary": "Миссионер",
       "Maps": "Карталар",
       "Cartography": "Картография",
-      "Architecture": "Сәулет өнері"
+      "Architecture": "Сәулет өнері",
+      "Ophiology": "Офиология"
     },
     "languages": {
       "French": "Француз",
@@ -8649,7 +8702,8 @@
       "Missionary": "Миссионер",
       "Maps": "Карталар",
       "Cartography": "Картография",
-      "Architecture": "Архитектура"
+      "Architecture": "Архитектура",
+      "Ophiology": "Офиология"
     },
     "languages": {
       "French": "Француз",
@@ -8807,7 +8861,8 @@
       "Missionary": "Misionář",
       "Maps": "Mapy",
       "Cartography": "Kartografie",
-      "Architecture": "Architektura"
+      "Architecture": "Architektura",
+      "Ophiology": "Ofiologie"
     },
     "languages": {
       "French": "Francouzština",
@@ -8965,7 +9020,8 @@
       "Missionary": "Missionær",
       "Maps": "Kort",
       "Cartography": "Kartografi",
-      "Architecture": "Arkitektur"
+      "Architecture": "Arkitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Fransk",
@@ -9123,7 +9179,8 @@
       "Missionary": "Місіонер",
       "Maps": "Карти",
       "Cartography": "Картографія",
-      "Architecture": "Архітектура"
+      "Architecture": "Архітектура",
+      "Ophiology": "Офіологія"
     },
     "languages": {
       "French": "Французька",
@@ -9281,7 +9338,8 @@
       "Missionary": "Misionar",
       "Maps": "Hărți",
       "Cartography": "Cartografie",
-      "Architecture": "Arhitectură"
+      "Architecture": "Arhitectură",
+      "Ophiology": "Ofiologie"
     },
     "languages": {
       "French": "Franceză",
@@ -9439,7 +9497,8 @@
       "Missionary": "Mîsyoner",
       "Maps": "Nexşe",
       "Cartography": "Nexşesazî",
-      "Architecture": "Mîmarî"
+      "Architecture": "Mîmarî",
+      "Ophiology": "Ofîolojî"
     },
     "languages": {
       "French": "Fransî",
@@ -9597,7 +9656,8 @@
       "Missionary": "മിഷണറി",
       "Maps": "ഭൂപടങ്ങൾ",
       "Cartography": "ഭൂപടനിർമ്മാണം",
-      "Architecture": "വാസ്തുവിദ്യ"
+      "Architecture": "വാസ്തുവിദ്യ",
+      "Ophiology": "സർപ്പശാസ്ത്രം"
     },
     "languages": {
       "French": "ഫ്രഞ്ച്",
@@ -9755,7 +9815,8 @@
       "Missionary": "Мисионар",
       "Maps": "Карте",
       "Cartography": "Картографија",
-      "Architecture": "Архитектура"
+      "Architecture": "Архитектура",
+      "Ophiology": "Офиологија"
     },
     "languages": {
       "French": "Француски",
@@ -9913,7 +9974,8 @@
       "Missionary": "Misionar",
       "Maps": "Karte",
       "Cartography": "Kartografija",
-      "Architecture": "Arhitektura"
+      "Architecture": "Arhitektura",
+      "Ophiology": "Ofiologija"
     },
     "languages": {
       "French": "Francuski",
@@ -10071,7 +10133,8 @@
       "Missionary": "Misionar",
       "Maps": "Karte",
       "Cartography": "Kartografija",
-      "Architecture": "Arhitektura"
+      "Architecture": "Arhitektura",
+      "Ophiology": "Ofiologija"
     },
     "languages": {
       "French": "Francuski",
@@ -10229,7 +10292,8 @@
       "Missionary": "مبلغ",
       "Maps": "نقشې",
       "Cartography": "نقشه جوړونه",
-      "Architecture": "معمارۍ"
+      "Architecture": "معمارۍ",
+      "Ophiology": "اوفیولوژي"
     },
     "languages": {
       "French": "فرانسیسي",
@@ -10387,7 +10451,8 @@
       "Missionary": "Onye ozi Ọma",
       "Maps": "Maapụ",
       "Cartography": "Ide maapụ",
-      "Architecture": "Nka ụlọ"
+      "Architecture": "Nka ụlọ",
+      "Ophiology": "Sayensị agwọ"
     },
     "languages": {
       "French": "French",
@@ -10545,7 +10610,8 @@
       "Missionary": "Sendeling",
       "Maps": "Kaarte",
       "Cartography": "Kartografie",
-      "Architecture": "Argitektuur"
+      "Architecture": "Argitektuur",
+      "Ophiology": "Ofiologie"
     },
     "languages": {
       "French": "Frans",
@@ -10703,7 +10769,8 @@
       "Missionary": "Missioner",
       "Maps": "Mapes",
       "Cartography": "Cartografia",
-      "Architecture": "Arquitectura"
+      "Architecture": "Arquitectura",
+      "Ophiology": "Ofiologia"
     },
     "languages": {
       "French": "Francès",
@@ -10861,7 +10928,8 @@
       "Missionary": "Мисионер",
       "Maps": "Карти",
       "Cartography": "Картография",
-      "Architecture": "Архитектура"
+      "Architecture": "Архитектура",
+      "Ophiology": "Офиология"
     },
     "languages": {
       "French": "Френски",
@@ -11019,7 +11087,8 @@
       "Missionary": "သာသနာပြုသူ",
       "Maps": "မြေပုံများ",
       "Cartography": "မြေပုံရေးသားခြင်း",
-      "Architecture": "ဗိသုကာ"
+      "Architecture": "ဗိသုကာ",
+      "Ophiology": "မြွေဗေဒ"
     },
     "languages": {
       "French": "ဖရန့်စစ်",
@@ -11177,7 +11246,8 @@
       "Missionary": "Xiriiriye",
       "Maps": "Khariidado",
       "Cartography": "Khariidadaynta",
-      "Architecture": "Naqshadaynta dhismaha"
+      "Architecture": "Naqshadaynta dhismaha",
+      "Ophiology": "Ofiyooloji"
     },
     "languages": {
       "French": "Far-Fransis",
@@ -11335,7 +11405,8 @@
       "Missionary": "Umthumeli",
       "Maps": "Amamephu",
       "Cartography": "Ukudweba amamephu",
-      "Architecture": "Ubuciko bokwakha"
+      "Architecture": "Ubuciko bokwakha",
+      "Ophiology": "IOfiyoloji"
     },
     "languages": {
       "French": "IsiFrentshi",
@@ -11493,7 +11564,8 @@
       "Missionary": "Misjonær",
       "Maps": "Kart",
       "Cartography": "Kartografi",
-      "Architecture": "Arkitektur"
+      "Architecture": "Arkitektur",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Fransk",
@@ -11651,7 +11723,8 @@
       "Missionary": "Missionər",
       "Maps": "Xəritələr",
       "Cartography": "Kartoqrafiya",
-      "Architecture": "Memarlıq"
+      "Architecture": "Memarlıq",
+      "Ophiology": "Ofiologiya"
     },
     "languages": {
       "French": "Fransız",
@@ -11809,7 +11882,8 @@
       "Missionary": "Misionera",
       "Maps": "Sarintany",
       "Cartography": "Fanaovana sarintany",
-      "Architecture": "Arsitektiora"
+      "Architecture": "Arsitektiora",
+      "Ophiology": "Ofiolojia"
     },
     "languages": {
       "French": "Frantsay",
@@ -11967,7 +12041,8 @@
       "Missionary": "Misionero",
       "Maps": "Mapakuna",
       "Cartography": "Mapa ruray",
-      "Architecture": "Wasi ruray yachay"
+      "Architecture": "Wasi ruray yachay",
+      "Ophiology": "Machaqway yachay"
     },
     "languages": {
       "French": "Fransis",
@@ -12125,7 +12200,8 @@
       "Missionary": "Cenhadwr",
       "Maps": "Mapiau",
       "Cartography": "Cartograffeg",
-      "Architecture": "Pensaernïaeth"
+      "Architecture": "Pensaernïaeth",
+      "Ophiology": "Offioleg"
     },
     "languages": {
       "French": "Ffrangeg",
@@ -12287,7 +12363,8 @@
       "Missionary": "Umutumwa",
       "Maps": "Amakarata",
       "Cartography": "Ubuhinga bwo gukora amakarata",
-      "Architecture": "Ubwubatsi"
+      "Architecture": "Ubwubatsi",
+      "Ophiology": "Ofiyolojiya"
     },
     "languages": {
       "French": "Igifaransa",
@@ -12449,7 +12526,8 @@
       "Missionary": "Umutumwa",
       "Maps": "Amakarita",
       "Cartography": "Ubuhanga bwo gukora amakarita",
-      "Architecture": "Ubwubatsi"
+      "Architecture": "Ubwubatsi",
+      "Ophiology": "Ofiyolojiya"
     },
     "languages": {
       "French": "Igifaransa",
@@ -12611,7 +12689,8 @@
       "Missionary": "مشنري",
       "Maps": "نقشا",
       "Cartography": "نقشي سازي",
-      "Architecture": "معماري"
+      "Architecture": "معماري",
+      "Ophiology": "اوفیولوجی"
     },
     "languages": {
       "French": "فرانسيسي",
@@ -12773,7 +12852,8 @@
       "Missionary": "Mubaligh",
       "Maps": "Peta",
       "Cartography": "Kartografi",
-      "Architecture": "Seni bina"
+      "Architecture": "Seni bina",
+      "Ophiology": "Ofiologi"
     },
     "languages": {
       "French": "Perancis",
@@ -12935,7 +13015,8 @@
       "Missionary": "傳教士",
       "Maps": "地圖",
       "Cartography": "地圖學",
-      "Architecture": "建築"
+      "Architecture": "建築",
+      "Ophiology": "蛇類學"
     },
     "languages": {
       "French": "法語",
@@ -13097,7 +13178,8 @@
       "Missionary": "传教士",
       "Maps": "地圖",
       "Cartography": "地圖學",
-      "Architecture": "建築"
+      "Architecture": "建築",
+      "Ophiology": "蛇類學"
     },
     "languages": {
       "French": "法語",
@@ -13259,7 +13341,8 @@
       "Missionary": "傳教士",
       "Maps": "地圖",
       "Cartography": "地圖學",
-      "Architecture": "建築"
+      "Architecture": "建築",
+      "Ophiology": "蛇類學"
     },
     "languages": {
       "French": "法語",
@@ -13421,7 +13504,8 @@
       "Missionary": "मिशनरी",
       "Maps": "नक्सा",
       "Cartography": "नक्सा विज्ञान",
-      "Architecture": "वास्तुकला"
+      "Architecture": "वास्तुकला",
+      "Ophiology": "सर्पविज्ञान"
     },
     "languages": {
       "French": "फ्रान्सेली",
@@ -13583,7 +13667,8 @@
       "Missionary": "Missioner",
       "Maps": "Xaritalar",
       "Cartography": "Kartografiya",
-      "Architecture": "Arxitektura"
+      "Architecture": "Arxitektura",
+      "Ophiology": "Ofiologiya"
     },
     "languages": {
       "French": "Fransuzcha",

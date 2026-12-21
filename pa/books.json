@@ -9091,5 +9091,66 @@
       }
     ],
     "collections": "50,000 ਸ਼ਬਦਾਂ ਤੋਂ ਘੱਟ; ਮਿਊਜ਼ੀਅਨ"
+  },
+  {
+    "id": "000142",
+    "title": "A Story of Serpent-Worship",
+    "author": "Syamacharan Sen",
+    "year": "1894",
+    "languages": "ਅੰਗਰੇਜ਼ੀ",
+    "image": "assets/images/bookthumb5.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "ਇਤਿਹਾਸ, ਧਰਮ, ਸੱਪ ਵਿਗਿਆਨ, ਭਾਰਤ, ਦੇਵੀ, ਪੁਰਾਣਕਾਲੀਕ ਕਥਾਵਾਂ, ਸਾਹਿਤ, ਏਸ਼ੀਆ, ਜੀਵ ਵਿਗਿਆਨ",
+    "thumbs": [
+      {
+        "class": "book-00866",
+        "label": "Ebgaramond",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english.pdf"
+      },
+      {
+        "class": "book-00867",
+        "label": "Atkinson",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-atkinson.pdf"
+      },
+      {
+        "class": "book-00868",
+        "label": "Biolinum",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-biolinum.pdf"
+      },
+      {
+        "class": "book-00869",
+        "label": "Coelacanth",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-coelacanth.pdf"
+      },
+      {
+        "class": "book-00870",
+        "label": "Aurical",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-aurical.pdf"
+      },
+      {
+        "class": "book-00871",
+        "label": "ਕਸਟਮ ਕਾਗਜ਼ ਡਿਜ਼ਾਈਨ 1",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-custom01.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "Markdown",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/Syamacharan-Sen/story-serpent-worship/full-text-english-gfm.md"
+      },
+      {
+        "text": "archive.org 'ਤੇ ਵੇਖੋ",
+        "link": "https://archive.org/details/syamacharan-sen-serpent-worship-1894-english/"
+      },
+      {
+        "text": "LaTeX ਫਾਈਲਾਂ",
+        "link": "https://github.com/solaranamnesis/syamacharan-sen/tree/main/story-serpent-worship"
+      },
+      {
+        "text": "ਐਚ.ਟੀ.ਐਮ.ਐਲ",
+        "link": "https://www.solaranamnesis.pub/pa/md-viewer.html#000142"
+      }
+    ],
+    "collections": "50,000 ਸ਼ਬਦਾਂ ਤੋਂ ਘੱਟ"
   }
 ]
