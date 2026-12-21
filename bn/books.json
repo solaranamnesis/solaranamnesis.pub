@@ -9091,5 +9091,66 @@
       }
     ],
     "collections": "৫০ হাজার শব্দের কম; মুসিয়ন"
+  },
+  {
+    "id": "000142",
+    "title": "A Story of Serpent-Worship",
+    "author": "Syamacharan Sen",
+    "year": "1301 বঙ্গাব্দ",
+    "languages": "ইংরেজি",
+    "image": "assets/images/bookthumb5.jpg",
+    "shelfFile": "assets/images/shelf_wood.png",
+    "subjects": "ইতিহাস, ধর্ম, সর্পবিদ্যা, ভারত, দেবী, মিথলজি, সাহিত্য, এশিয়া, জীববিদ্যা",
+    "thumbs": [
+      {
+        "class": "book-00866",
+        "label": "Ebgaramond",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english.pdf"
+      },
+      {
+        "class": "book-00867",
+        "label": "Atkinson",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-atkinson.pdf"
+      },
+      {
+        "class": "book-00868",
+        "label": "Biolinum",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-biolinum.pdf"
+      },
+      {
+        "class": "book-00869",
+        "label": "Coelacanth",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-coelacanth.pdf"
+      },
+      {
+        "class": "book-00870",
+        "label": "Aurical",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-aurical.pdf"
+      },
+      {
+        "class": "book-00871",
+        "label": "কাস্টম কাগজ নকশা 1",
+        "pdfUrl": "https://cdn.solaranamnesis.com/SyamacharanSen/syamacharan-sen-serpent-worship-1894-english-custom01.pdf"
+      }
+    ],
+    "footer": [
+      {
+        "text": "মার্কডাউন",
+        "link": "https://www.solaranamnesis.pub/MarkdownFiles/Syamacharan-Sen/story-serpent-worship/full-text-english-gfm.md"
+      },
+      {
+        "text": "archive.org এ দেখুন",
+        "link": "https://archive.org/details/syamacharan-sen-serpent-worship-1894-english/"
+      },
+      {
+        "text": "LaTeX ফাইল",
+        "link": "https://github.com/solaranamnesis/syamacharan-sen/tree/main/story-serpent-worship"
+      },
+      {
+        "text": "এইচটিএমএল",
+        "link": "https://www.solaranamnesis.pub/bn/md-viewer.html#000142"
+      }
+    ],
+    "collections": "৫০ হাজার শব্দের কম"
   }
 ]
